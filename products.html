@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>产品路线图 | 宏湃半导体</title>
+<meta name="description" content="宏湃半导体 芯片和器件层产品路线图：48V–6000V 二维网格矩阵，一期量产 / 二期研发 / 三期规划三阶段，覆盖消费、工业、车载、轨道交通与电网输配。" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Noto+Sans+SC:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="container nav__inner">
+    <a class="brand" href="index.html" aria-label="宏湃半导体 首页">
+      <img class="brand__logo" src="assets/logo-hp.png" alt="宏湃半导体 HP Logo" width="28" height="28" />
+      <span class="brand__name">宏湃<span>半导体</span></span>
+    </a>
+    <nav class="nav__links" id="nav-menu" aria-label="主导航">
+      <a href="index.html">首页</a>
+      <a href="business.html">业务架构</a>
+      <a href="products.html" class="active">产品路线图</a>
+      <a href="applications.html">应用场景</a>
+      <a href="contact.html">联系我们</a>
+    </nav>
+    <a href="contact.html" class="btn btn--primary nav__cta">商务咨询</a>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="菜单"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container">
+    <div class="crumb"><a href="index.html">首页</a> / 产品路线图</div>
+    <h1>48V – 6000V 器件产品路线图</h1>
+    <p>以消费级与轻工业市场起步，各耐压等级器件性能均处于世界前列；其中 6000V 器件为全球唯一，面向电网输配。</p>
+  </div>
+</section>
+
+<!-- ============================================================
+     网格矩阵路线图（按原图重建：行=耐压 / 列=Rds,on / 格内图标+标签）
+     ============================================================ -->
+<section class="section">
+  <div class="container">
+    <div class="section-head reveal center">
+      <span class="section-tag">// PRODUCT ROADMAP</span>
+      <h2>器件产品路线图矩阵</h2>
+      <p>点击任意单元格查看详情。<b class="txt-green">绿点</b>=可量产 · <b class="txt-amber">黄点</b>=研发中 · <b class="txt-red">红点</b>=规划品类。★ 旗舰 · <b class="txt-world">紫底横幅</b>=全球唯一 6000V。</p>
+    </div>
+
+    <!-- 阶段筛选 -->
+    <div class="roadmap__filters reveal" role="group" aria-label="按阶段筛选">
+      <button class="chip active" data-phase="all">全部</button>
+      <button class="chip" data-phase="1"><i class="sw sw-1"></i>一期 · 可量产</button>
+      <button class="chip" data-phase="2"><i class="sw sw-2"></i>二期 · 研发中</button>
+      <button class="chip" data-phase="3"><i class="sw sw-3"></i>三期 · 规划品类</button>
+    </div>
+
+    <!-- 矩阵主体 -->
+    <div class="matrix-wrap reveal" id="matrixWrap">
+
+      <table class="matrix" role="grid" aria-label="器件产品路线图网格矩阵">
+        <thead>
+          <tr>
+            <th class="matrix__axis matrix__axis-y" scope="col">耐压<br>V</th>
+            <th class="matrix__axis-x" colspan="9">内阻 mΩ →</th>
+          </tr>
+          <tr class="matrix__cols">
+            <th></th>
+            <th>850</th><th>450</th><th>200</th><th>150</th>
+            <th>100</th><th>75</th><th>50</th><th>4.5</th><th>1.5</th>
+          </tr>
+        </thead>
+        <tbody>
+
+          <!-- ===== Row 6000 · 全球唯一 ===== -->
+          <tr class="matrix__sun-row">
+            <th class="matrix__row-label" scope="row">6000</th>
+            <td class="mcell mcell--world" colspan="9" data-phase="3" tabindex="0" role="button" aria-pressed="false"
+                data-name="全球唯一 蓝宝石衬底 6000V 功率器件"
+                data-v="6000V" data-rds="—" data-app="电网输配"
+                data-emoji="train"
+                data-note="全球唯一的蓝宝石衬底 6000V 功率器件，突破 GaN 器件高耐压瓶颈，面向电网输配。">
+              <span class="mcell__world">
+                <svg class="mcell__world-sun" viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="12" cy="12" r="5" fill="#fbbf24"/>
+                  <g stroke="#f59e0b" stroke-width="2" stroke-linecap="round">
+                    <line x1="12" y1="1" x2="12" y2="4"/><line x1="12" y1="20" x2="12" y2="23"/>
+                    <line x1="1" y1="12" x2="4" y2="12"/><line x1="20" y1="12" x2="23" y2="12"/>
+                    <line x1="4" y1="4" x2="6" y2="6"/><line x1="18" y1="18" x2="20" y2="20"/>
+                    <line x1="4" y1="20" x2="6" y2="18"/><line x1="18" y1="6" x2="20" y2="4"/>
+                  </g>
+                </svg>
+                <span class="mcell__world-text">
+                  <strong><span class="world-badge">◆ 全球唯一</span>蓝宝石衬底 <em class="world-v">6000V</em></strong>
+                  <small>电网输配</small>
+                </span>
+              </span>
+            </td>
+          </tr>
+
+          <!-- Row 3300 · 特种应用 -->
+          <tr>
+            <th class="matrix__row-label">3300</th>
+            <td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+            <td class="mcell mcell--3" colspan="2" data-phase="3" tabindex="0" role="button" aria-pressed="false"
+                data-name="特种高压应用器件" data-v="3300V" data-rds="4.5–1.5 mΩ"
+                data-app="轨道交通" data-emoji="train"
+                data-note="三期规划品类，面向高功率密度特殊场景与轨道交通输电。">
+              <span class="mcell__cat">特种应用</span>
+            </td>
+          </tr>
+
+          <!-- Row 1700 · 工业级 + 车规级 -->
+          <tr>
+            <th class="matrix__row-label">1700</th>
+            <td></td><td></td><td></td><td></td><td></td><td></td>
+            <td class="mcell mcell--2" data-phase="2" tabindex="0" role="button" aria-pressed="false"
+                data-name="工业级器件" data-v="1700V" data-rds="50 mΩ"
+                data-app="工业电源" data-emoji="factory"
+                data-note="二期研发中，面向高可靠性工业电源场景。">
+              <span class="mcell__cat">工业级</span>
+            </td>
+            <td class="mcell mcell--2" data-phase="2" tabindex="0" role="button" aria-pressed="false"
+                data-name="车载预研器件" data-v="1700V" data-rds="4.5 mΩ"
+                data-app="车载主驱 · 工业电源" data-emoji="car"
+                data-note="二期研发中，面向车载主驱等高可靠场景。">
+              <span class="mcell__cat">车规级</span>
+            </td>
+            <td></td>
+          </tr>
+
+          <!-- Row 1200 · 工业级 + ★2 + 车规级 -->
+          <tr>
+            <th class="matrix__row-label">1200</th>
+            <td></td><td></td><td></td>
+            <td class="mcell mcell--1" data-phase="1" tabindex="0" role="button" aria-pressed="false"
+                data-name="GaN 功率芯片" data-v="1200V" data-rds="150 mΩ"
+                data-app="光伏逆变 · OBC" data-emoji="wrench"
+                data-note="一期量产延伸，GaN 芯片裸片形态，可封装为多种器件形式。">
+              <span class="mcell__cat">工业级</span>
+            </td>
+            <td></td>
+            <td class="mcell mcell--2 mcell--star" data-phase="2" tabindex="0" role="button" aria-pressed="false"
+                data-name="二期旗舰器件" data-v="1200V" data-rds="75 mΩ"
+                data-app="光伏 · OBC · 车载" data-emoji="wrench"
+                data-note="二期产品性能标杆，面向光伏逆变、车载充电机(OBC)等工业+车载场景。">
+              <span class="mcell__star">★2</span>
+            </td>
+            <td class="mcell mcell--2" data-phase="2" tabindex="0" role="button" aria-pressed="false"
+                data-name="工业级器件" data-v="1200V" data-rds="50 mΩ"
+                data-app="工业电源" data-emoji="factory"
+                data-note="二期研发中，面向工业级电源与能源系统。">
+              <span class="mcell__cat">工业级</span>
+            </td>
+            <td class="mcell mcell--2" data-phase="2" tabindex="0" role="button" aria-pressed="false"
+                data-name="车载器件" data-v="1200V" data-rds="4.5 mΩ"
+                data-app="OBC · 车载主驱" data-emoji="car"
+                data-note="二期研发中，面向车载充电机与主驱逆变器。">
+              <span class="mcell__cat">车规级</span>
+            </td>
+            <td></td>
+          </tr>
+
+          <!-- Row 900 · 消费级 colspan5 + ★1 + 工业级 + 车规级 -->
+          <tr>
+            <th class="matrix__row-label">900</th>
+            <td class="mcell mcell--1" colspan="5" data-phase="1" tabindex="0" role="button" aria-pressed="false"
+                data-name="消费级器件系列" data-v="900V" data-rds="850–100 mΩ"
+                data-app="快充 · 适配器 · 家电 · 数据中心" data-emoji="zap"
+                data-note="一期量产主力，覆盖消费级快充、适配器、白电与数据中心电源，高频高效。">
+              <span class="mcell__cat">消费级</span>
+            </td>
+            <td class="mcell mcell--1 mcell--star mcell--flagship" data-phase="1" tabindex="0" role="button" aria-pressed="false"
+                data-name="一期旗舰器件" data-v="900V" data-rds="75 mΩ"
+                data-app="消费级 / 工业级" data-emoji="zap"
+                data-note="★ 一期旗舰产品，位于消费到工业的交界线，兼顾效率与成本。">
+              <span class="mcell__star">★1</span>
+            </td>
+            <td class="mcell mcell--2" data-phase="2" tabindex="0" role="button" aria-pressed="false"
+                data-name="工业级器件" data-v="900V" data-rds="50 mΩ"
+                data-app="工业电源" data-emoji="factory"
+                data-note="二期研发方向，将一期技术向更高电压工业场景拓展。">
+              <span class="mcell__cat">工业级</span>
+            </td>
+            <td class="mcell mcell--2" data-phase="2" tabindex="0" role="button" aria-pressed="false"
+                data-name="车载器件" data-v="900V" data-rds="4.5 mΩ"
+                data-app="OBC" data-emoji="car"
+                data-note="二期研发中，面向车载充电机(OBC)等低压车载场景。">
+              <span class="mcell__cat">车规级</span>
+            </td>
+          </tr>
+
+          <!-- Row 750 · 消费级 + 工业级 + 车规级 -->
+          <tr>
+            <th class="matrix__row-label">750</th>
+            <td class="mcell mcell--1" colspan="2" data-phase="1" tabindex="0" role="button" aria-pressed="false"
+                data-name="消费级器件" data-v="750V" data-rds="850–450 mΩ"
+                data-app="手机快充 · 适配器" data-emoji="zap"
+                data-note="一期量产，面向手机/平板快充等消费电子产品。">
+              <span class="mcell__cat">消费级</span>
+            </td>
+            <td class="mcell mcell--1" colspan="4" data-phase="1" tabindex="0" role="button" aria-pressed="false"
+                data-name="消费/工业级过渡器件" data-v="750V" data-rds="200–75 mΩ"
+                data-app="家电 · 工业辅助 · 机器人" data-emoji="factory"
+                data-note="一期量产，消费与工业的过渡地带，含电机驱动与机器人关节。">
+              <span class="mcell__cat">工业级</span>
+            </td>
+            <td class="mcell mcell--2" data-phase="2" tabindex="0" role="button" aria-pressed="false"
+                data-name="车载辅助器件" data-v="750V" data-rds="50 mΩ"
+                data-app="车载辅助电源" data-emoji="car"
+                data-note="二期研发中，面向车载辅助电源系统。">
+              <span class="mcell__cat">车规级</span>
+            </td>
+            <td></td><td></td>
+          </tr>
+
+          <!-- Row 100 · 消费级 + 特种应用 -->
+          <tr>
+            <th class="matrix__row-label">100</th>
+            <td></td><td></td><td></td><td></td><td></td>
+            <td class="mcell mcell--1" data-phase="1" tabindex="0" role="button" aria-pressed="false"
+                data-name="智能家居器件" data-v="100V" data-rds="75 mΩ"
+                data-app="扫地机器人 · 智能家居" data-emoji="bot"
+                data-note="一期量产，面向智能家居与低功耗终端电源管理。">
+              <span class="mcell__cat">消费级</span>
+            </td>
+            <td></td>
+            <td class="mcell mcell--3" colspan="2" data-phase="3" tabindex="0" role="button" aria-pressed="false"
+                data-name="特种高功率密度器件" data-v="100V" data-rds="4.5–1.5 mΩ"
+                data-app="特殊高功率密度" data-emoji="satellite"
+                data-note="三期规划品类，极低导通电阻极限规格特殊应用场景。">
+              <span class="mcell__cat">特种应用</span>
+            </td>
+          </tr>
+
+          <!-- Row 50 · 特种应用 -->
+          <tr>
+            <th class="matrix__row-label">50</th>
+            <td></td><td></td><td></td><td></td><td></td><td></td><td></td>
+            <td></td>
+            <td class="mcell mcell--3" data-phase="3" tabindex="0" role="button" aria-pressed="false"
+                data-name="超低阻特种器件" data-v="50V" data-rds="1.5 mΩ"
+                data-app="特殊应用" data-emoji="satellite"
+                data-note="三期规划品类，超低导通电阻特殊应用。">
+              <span class="mcell__cat">特种应用</span>
+            </td>
+          </tr>
+
+        </tbody>
+      </table>
+
+      <!-- 图例 -->
+      <div class="matrix__legend">
+        <span><i class="sw sw-1"></i>绿点 · 可量产</span>
+        <span><i class="sw sw-2"></i>黄点 · 研发中</span>
+        <span><i class="sw sw-3"></i>红点 · 规划品类</span>
+        <span><i class="sw sw-star"></i>★ 旗舰产品</span>
+        <span><i class="sw sw-sun"></i>紫底横幅 · 全球唯一 6000V</span>
+      </div>
+    </div><!-- /matrix-wrap -->
+
+    <!-- 详情面板 -->
+    <aside class="roadmap__detail reveal" id="detail" aria-live="polite">
+      <span class="phase-badge phase-badge--1" id="d-phase">一期 · 可量产</span>
+      <h3 id="d-name">点击矩阵中的单元格查看详情</h3>
+      <div class="spec"><span class="k">耐压</span><span class="v mono" id="d-v">—</span></div>
+      <div class="spec"><span class="k">导通电阻</span><span class="v mono" id="d-rds">—</span></div>
+      <div class="spec"><span class="k">典型应用</span><span class="v"><span class="app-ic" id="d-app-ic"></span><span id="d-app">—</span></span></div>
+      <p class="note" id="d-note">选择上方矩阵中的任意产品格子，查看该产品的详细参数与应用说明。</p>
+    </aside>
+
+  </div>
+</section>
+
+<!-- 三阶段策略 -->
+<section class="section section--soft">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-tag">// THREE-PHASE STRATEGY</span>
+      <h2>三步走产品策略</h2>
+      <p>用消费级养技术、用工业级赚利润、用车规级建壁垒。</p>
+    </div>
+    <div class="grid-3">
+      <article class="phase-card phase-card--1 reveal">
+        <div class="phase-card__tag">一期 · 可量产</div>
+        <h3>48 – 900V</h3>
+        <p class="phase-card__sub">消费级 / 轻工业</p>
+        <p>高开关频率、极致能效，面向快充、适配器、家电与电机驱动。快速跑通产线、建立规模。</p>
+        <div class="tags"><span class="tag">快充</span><span class="tag">适配器</span><span class="tag">家电</span><span class="tag">机器人</span></div>
+      </article>
+      <article class="phase-card phase-card--2 reveal">
+        <div class="phase-card__tag">二期 · 研发中</div>
+        <h3>1200 – 1700V</h3>
+        <p class="phase-card__sub">工业级 + 车载</p>
+        <p>面向光伏逆变、车载充电机（OBC）、工业电源与车载主驱，建立高毛利与品牌壁垒。</p>
+        <div class="tags"><span class="tag">光伏</span><span class="tag">储能</span><span class="tag">OBC</span><span class="tag">工业电源</span></div>
+      </article>
+      <article class="phase-card phase-card--3 reveal">
+        <div class="phase-card__tag">三期 · 规划品类</div>
+        <h3>3300 – 6000V</h3>
+        <p class="phase-card__sub">轨道交通 + 电网输配</p>
+        <p>面向轨道交通、电网输配与特殊高功率密度场景，以 6000V 全球唯一器件建立技术护城河。</p>
+        <div class="tags"><span class="tag">轨道交通</span><span class="tag">电网输配</span><span class="tag">特种电源</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 外延能力 -->
+<section class="section">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-tag">// EPITAXY CAPABILITY</span>
+      <h2>4 / 6 / 8 / 12 寸三衬底外延</h2>
+      <p>尺寸与材料双维度全覆盖：尺寸 4–12″ 全系列 GaN 外延能力，材料覆盖蓝宝石、碳化硅与硅基三种衬底。其中蓝宝石 12″ 外延为全球唯一；碳化硅因行业尚无 12″ 衬底，目前以 6–8″ 为主。</p>
+    </div>
+    <div class="grid-4">
+      <div class="wafer reveal"><div class="wafer__size mono">4″</div><div class="wafer__cap">蓝宝石 / 碳化硅 / 硅基</div></div>
+      <div class="wafer reveal"><div class="wafer__size mono">6″</div><div class="wafer__cap">蓝宝石 / 碳化硅 / 硅基</div></div>
+      <div class="wafer reveal"><div class="wafer__size mono">8″</div><div class="wafer__cap">蓝宝石 / 碳化硅 / 硅基</div></div>
+      <div class="wafer wafer--spot reveal"><div class="wafer__size mono">12″</div><div class="wafer__cap">蓝宝石 / 硅基</div><div class="wafer__badge">蓝宝石全球唯一 · 硅基非独占</div></div>
+    </div>
+    <div class="epitaxy-note reveal">
+      <div class="epitaxy-note__item">
+        <span class="en-tag">全球唯一</span>
+        <p><b>12 寸蓝宝石衬底外延 — 全球唯一。</b>全球唯一的大尺寸蓝宝石基 GaN 外延能力，绝缘性与热稳定性更优。</p>
+      </div>
+      <div class="epitaxy-note__item">
+        <span class="en-tag">DUAL ROUTE</span>
+        <p><b>蓝宝石 + 碳化硅 + 硅基 三路线并行。</b>硅基拼成本与量产规模，蓝宝石拼高压耐受与射频损耗，碳化硅补位超高压与高温场景，按应用灵活选型。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="cta-box reveal">
+      <h2>需要选型建议或定制规格？</h2>
+      <p>告诉我们目标电压、功率与应用场景，我们将匹配最合适的器件或模组平台。</p>
+      <div class="cta-actions">
+        <a href="contact.html" class="btn btn--primary">获取选型支持</a>
+        <a href="applications.html" class="btn btn--outline">查看应用场景</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__about">
+        <a class="brand" href="index.html"><img class="brand__logo" src="assets/logo-hp.png" alt="宏湃半导体 HP Logo" width="28" height="28" /><span class="brand__name">宏湃<span>半导体</span></span></a>
+        <p>蓝宝石衬底氮化镓功率半导体，覆盖外延材料、芯片和器件、模组设计、电源方案全栈，48V–6000V 产品矩阵。</p>
+      </div>
+      <div><h4>业务</h4><a href="business.html">外延服务</a><a href="business.html">功率芯片和器件</a><a href="business.html">功率模组</a><a href="business.html">电源方案</a></div>
+      <div><h4>产品</h4><a href="products.html">器件路线图</a><a href="products.html">三阶段策略</a><a href="products.html">外延能力</a><a href="products.html">6000V 器件</a></div>
+      <div><h4>联系</h4><a href="contact.html">商务合作</a><a href="contact.html">技术交流</a><a href="contact.html">样品申请</a><a href="contact.html">加入我们</a></div>
+    </div>
+    <div class="footer__bottom"><span>&copy; 2026 宏湃半导体（示例演示）. 保留所有权利.</span><span class="mono">Sapphire Substrate &middot; GaN Power Semiconductor</span></div>
+  </div>
+</footer>
+
+<script>
+  // Nav scroll
+  const nav = document.getElementById('nav');
+  const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 24);
+  onScroll(); window.addEventListener('scroll', onScroll, { passive: true });
+
+  // === 移动端导航抽屉 ===
+  const navToggle = document.querySelector('.nav__toggle');
+  const navMenu = document.getElementById('nav-menu');
+  if (navToggle && navMenu) {
+    navToggle.addEventListener('click', () => {
+      const open = navMenu.classList.toggle('is-open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    navMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      navMenu.classList.remove('is-open');
+      navToggle.setAttribute('aria-expanded', 'false');
+    }));
+  }
+
+  // Reveal animation
+  const io = new IntersectionObserver((es) => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach((el, i) => { el.style.transitionDelay = (i % 4) * 70 + 'ms'; io.observe(el); });
+
+  // ========== 网格矩阵交互 ==========
+  const detail = {
+    phase: document.getElementById('d-phase'),
+    name: document.getElementById('d-name'),
+    v: document.getElementById('d-v'),
+    rds: document.getElementById('d-rds'),
+    app: document.getElementById('d-app'),
+    app_ic: document.getElementById('d-app-ic'),
+    note: document.getElementById('d-note'),
+  };
+  const phaseLabel = { '1': '一期 &middot; 可量产', '2': '二期 &middot; 研发中', '3': '三期 &middot; 规划品类' };
+
+  // 线性图标（currentColor，24x24）替代 emoji，遵循 Anti-Slop
+  const ICON_SVG = {
+    zap: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>',
+    car: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13l2-5a3 3 0 0 1 2.8-2h8.4A3 3 0 0 1 19 8l2 5"/><path d="M3 13h18v5a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><circle cx="7.5" cy="15.5" r="1.2"/><circle cx="16.5" cy="15.5" r="1.2"/></svg>',
+    factory: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 20a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8l-7 5V8l-7 5V8l-7 5Z"/><path d="M6 18v.01M12 18v.01M18 18v.01"/></svg>',
+    train: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="5" width="14" height="12" rx="3"/><path d="M5 11h14"/><circle cx="9" cy="14.5" r="1.2"/><circle cx="15" cy="14.5" r="1.2"/><path d="M9 17l-2 3M15 17l2 3"/></svg>',
+    satellite: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14a8 8 0 0 1 8-8"/><path d="M12 6a8 8 0 0 1 8 8"/><circle cx="12" cy="12" r="2"/><path d="M12 14v7"/><path d="M9.5 21h5"/></svg>',
+    bot: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="8" width="14" height="10" rx="2"/><path d="M12 4v4"/><circle cx="9.5" cy="13" r="1"/><circle cx="14.5" cy="13" r="1"/><path d="M9 16h6"/></svg>',
+    wrench: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>'
+  };
+
+  const cells = document.querySelectorAll('.mcell');
+
+  function showDetail(el) {
+    const p = el.dataset.phase || '1';
+    detail.phase.innerHTML = phaseLabel[p] || '';
+    detail.phase.className = 'phase-badge phase-badge--' + p;
+    detail.name.textContent = el.dataset.name || '';
+    detail.v.textContent = el.dataset.v || '—';
+    detail.rds.textContent = el.dataset.rds || '—';
+    detail.app_ic.innerHTML = ICON_SVG[el.dataset.emoji] || '';
+    detail.app.textContent = el.dataset.app || '';
+    detail.note.textContent = el.dataset.note || '';
+    cells.forEach(c => { c.classList.remove('is-active'); c.setAttribute('aria-pressed', 'false'); });
+    el.classList.add('is-active');
+    el.setAttribute('aria-pressed', 'true');
+  }
+
+  cells.forEach(cell => {
+    cell.addEventListener('click', () => showDetail(cell));
+    cell.addEventListener('mouseenter', () => showDetail(cell));
+    cell.addEventListener('focus', () => showDetail(cell));
+  });
+
+  // 默认展示旗舰 ★1
+  const flagship = document.querySelector('.mcell--flagship');
+  if (flagship) showDetail(flagship);
+
+  // 阶段筛选
+  document.querySelectorAll('.chip').forEach(chip => {
+    chip.addEventListener('click', () => {
+      document.querySelectorAll('.chip').forEach(c => c.classList.remove('active'));
+      chip.classList.add('active');
+      const p = chip.dataset.phase;
+      cells.forEach(c => {
+        if (!c.dataset.phase) return;
+        const hide = p !== 'all' && c.dataset.phase !== p;
+        c.classList.toggle('hidden-cell', hide);
+        c.style.pointerEvents = hide ? 'none' : '';
+      });
+    });
+  });
+</script>
+</body>
+</html>

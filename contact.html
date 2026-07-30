@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>联系我们 | 宏湃半导体</title>
+<meta name="description" content="联系宏湃半导体：商务合作、技术交流、样品申请与人才招聘。" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Noto+Sans+SC:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="container nav__inner">
+    <a class="brand" href="index.html" aria-label="宏湃半导体 首页">
+      <img class="brand__logo" src="assets/logo-hp.png" alt="宏湃半导体 HP Logo" width="28" height="28" />
+      <span class="brand__name">宏湃<span>半导体</span></span>
+    </a>
+    <nav class="nav__links" id="nav-menu" aria-label="主导航">
+      <a href="index.html">首页</a>
+      <a href="business.html">业务架构</a>
+      <a href="products.html">产品路线图</a>
+      <a href="applications.html">应用场景</a>
+      <a href="contact.html" class="active">联系我们</a>
+    </nav>
+    <a href="contact.html" class="btn btn--primary nav__cta">商务咨询</a>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="菜单"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container">
+    <div class="crumb"><a href="index.html">首页</a> / 联系我们</div>
+    <h1>让我们开始对话</h1>
+    <p>无论是商务合作、技术交流、样品申请还是加入团队，欢迎留下信息，我们将尽快与你联系。</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="contact-grid">
+      <!-- 表单 -->
+      <form class="reveal" onsubmit="return false;" aria-label="联系表单">
+        <div class="form-field">
+          <label for="name">姓名 *</label>
+          <input id="name" name="name" type="text" placeholder="您的称呼" required />
+        </div>
+        <div class="form-field">
+          <label for="company">公司 / 机构</label>
+          <input id="company" name="company" type="text" placeholder="所属公司或单位" />
+        </div>
+        <div class="form-field">
+          <label for="email">邮箱 *</label>
+          <input id="email" name="email" type="email" placeholder="name@company.com" required />
+        </div>
+        <div class="form-field">
+          <label for="topic">咨询类别</label>
+          <select id="topic" name="topic">
+            <option>商务合作</option>
+            <option>技术交流</option>
+            <option>样品申请</option>
+            <option>电源方案定制</option>
+            <option>加入我们</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="msg">需求描述</label>
+          <textarea id="msg" name="msg" rows="4" placeholder="请简要描述您的功率需求（电压 / 功率 / 应用场景）"></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary btn--block">提交咨询</button>
+      </form>
+
+      <!-- 信息卡 -->
+      <aside class="info-card reveal">
+        <h3>联系方式</h3>
+        <div class="row"><b>商务</b><span>contact@hongpai-semi.com</span></div>
+        <div class="row"><b>技术</b><span>tech@hongpai-semi.com</span></div>
+        <div class="row"><b>电话</b><span>+86 400-000-0000</span></div>
+        <div class="row"><b>地址</b><span>示例：某市高新技术产业园区</span></div>
+        <div class="row"><b>时间</b><span>工作日 9:00 – 18:00</span></div>
+        <p style="margin-top:var(--sp-6); font-size:var(--fs-sm); color:#aab8d0;">提交后我们的业务或技术团队将在 1–2 个工作日内与您联系。</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__about">
+        <a class="brand" href="index.html"><img class="brand__logo" src="assets/logo-hp.png" alt="宏湃半导体 HP Logo" width="28" height="28" /><span class="brand__name">宏湃<span>半导体</span></span></a>
+        <p>蓝宝石衬底氮化镓功率半导体，覆盖外延材料、芯片和器件、模组设计、电源方案全链条，48V–6000V 产品矩阵。</p>
+      </div>
+      <div><h4>业务</h4><a href="business.html">外延服务</a><a href="business.html">功率芯片和器件</a><a href="business.html">功率模组</a><a href="business.html">电源方案</a></div>
+      <div><h4>产品</h4><a href="products.html">器件路线图</a><a href="products.html">三阶段策略</a><a href="products.html">外延能力</a><a href="products.html">6000V 器件</a></div>
+      <div><h4>联系</h4><a href="contact.html">商务合作</a><a href="contact.html">技术交流</a><a href="contact.html">样品申请</a><a href="contact.html">加入我们</a></div>
+    </div>
+    <div class="footer__bottom"><span>© 2026 宏湃半导体（示例演示）. 保留所有权利.</span><span class="mono">Sapphire Substrate · GaN Power Semiconductor</span></div>
+  </div>
+</footer>
+
+<script>
+  const nav = document.getElementById('nav');
+  const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 24);
+  onScroll(); window.addEventListener('scroll', onScroll, { passive: true });
+
+  // === 移动端导航抽屉 ===
+  const navToggle = document.querySelector('.nav__toggle');
+  const navMenu = document.getElementById('nav-menu');
+  if (navToggle && navMenu) {
+    navToggle.addEventListener('click', () => {
+      const open = navMenu.classList.toggle('is-open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    navMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      navMenu.classList.remove('is-open');
+      navToggle.setAttribute('aria-expanded', 'false');
+    }));
+  }
+  const io = new IntersectionObserver((es) => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach((el, i) => { el.style.transitionDelay = (i % 4) * 70 + 'ms'; io.observe(el); });
+</script>
+</body>
+</html>
